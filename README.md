@@ -19,7 +19,7 @@
 
 - 📫 How to reach me **https://linktr.ee/siddhant_k08**
 
-- 📄 Know about my experiences [https://t.co/lyJNECMdOW](https://t.co/lyJNECMdOW)
+- 📄 Know about my experiences [here](https://suave-spade-144.notion.site/Siddhant-Kulkarni-14b863ce9bf5804aacb6c2331b64f066?source=copy_link)
 
 - ⚡ Fun fact **I like Football and listen to a lot of music**
 
