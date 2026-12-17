@@ -1,37 +1,71 @@
-<h1 align="center">Hi 👋, I'm Siddhant</h1>
-<h3 align="center">A passionate blockchain developer from India</h3>
+# Hey, I'm Siddhant
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=siddhant-k08&label=Profile%20views&color=0e75b6&style=flat" alt="siddhant-k08" /> </p>
+<img src="assets/me.jpg" alt="Siddhant Kulkarni" width="96" align="left" hspace="16">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=siddhant-k08" alt="siddhant-k08" /></a> </p>
+**I build software where money moves on its own, and I ship the whole thing.**<br>
+Smart contracts, agent backends and the apps on top.
 
-<p align="left"> <a href="https://twitter.com/siddhant8903" target="blank"><img src="https://img.shields.io/twitter/follow/siddhant8903?logo=twitter&style=for-the-badge" alt="siddhant8903" /></a> </p>
+Open to full-time roles. [Portfolio](https://portfolio-siddhant-kulkarnis-projects.vercel.app/)
 
-- 🔭 I’m currently working on [BuidlGuidl (contributing to Scaffold-ETH 2)](https://github.com/scaffold-eth)
+<br clear="left">
 
-- 👯 I’m looking to collaborate on **Open-Source projects**
+## Flagships
 
-- 📝 I regularly write articles on [https://siddhantk08.hashnode.dev/](https://siddhantk08.hashnode.dev/)
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="assets/snapcap.jpg" alt="SnapCap"><br>
+<b>SnapCap</b><br>
+Point your phone at a ticker or a sneaker. It tells you which token is real and what the market says.<br>
+<sub>Expo, Solana Mobile</sub><br>
+<a href="https://github.com/siddhant-k08/snapcap">Code</a>
+</td>
+<td width="33%" valign="top">
+<img src="assets/surplus.jpg" alt="Surplus"><br>
+<b>Surplus</b><br>
+Sells cited stock briefs for USDC over x402 on Base. Invests only the leftover. Owner signs every trade.<br>
+<sub>Base, x402</sub><br>
+<a href="https://surplus-eosin-seven.vercel.app">Live</a> · <a href="https://github.com/siddhant-k08/surplus">Code</a>
+</td>
+<td width="33%" valign="top">
+<img src="assets/oddsville.jpg" alt="Oddsville"><br>
+<b>Oddsville</b><br>
+A town of AI residents who sell money-back tips. Sealed on Hedera, markets on Uniswap v4.<br>
+<sub>Hedera, ENS</sub><br>
+<a href="https://oddsville-world.onrender.com">Live</a> · <a href="https://github.com/siddhant-k08/oddsville">Code</a>
+</td>
+</tr>
+</table>
 
-- 💬 Ask me about **The Graph, Scaffold-ETH 2**
+## The receipt
 
-- 🔗 Find my portfolio website, [here](https://portfolio-siddhant-kulkarnis-projects.vercel.app/)
+```
+first mainnet sale ........ 27 Nov
+agents with own wallets ... 6
+mainnet trades, test size . 2
+merged PRs ................ 11 across 8 repos
+chains built on ........... 4
+```
 
-- 📫 How to reach me **https://linktr.ee/siddhant_k08**
+## Open source
 
-- 📄 Know about my experiences [here](https://suave-spade-144.notion.site/Siddhant-Kulkarni-14b863ce9bf5804aacb6c2331b64f066?source=copy_link)
+[Merged PRs](https://github.com/pulls?q=is%3Apr+author%3Asiddhant-k08+is%3Amerged) in
+[create-eth-extensions](https://github.com/scaffold-eth/create-eth-extensions) (3),
+[1claw-cli](https://github.com/1clawAI/1claw-cli) (2),
+[graphprotocol/docs](https://github.com/graphprotocol/docs),
+[kuru-terminal](https://github.com/monad-developers/kuru-terminal),
+[scaffold-eth-monad](https://github.com/monad-developers/scaffold-eth-monad),
+[stellopay-frontend](https://github.com/Stellopay/stellopay-frontend),
+[Uzima-Frontend](https://github.com/Stellar-Uzima/Uzima-Frontend) and
+[batch13.buidlguidl.com](https://github.com/BuidlGuidl/batch13.buidlguidl.com).
 
-- ⚡ Fun fact **I like Football and listen to a lot of music**
+## Also built
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/siddhant8903" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="siddhant8903" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/siddhant-kulkarni-047a00226" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="siddhant-kulkarni-047a00226" height="30" width="40" /></a>
-</p>
+[1Claw MCP](https://github.com/siddhant-k08/1claw-mcp): tools that fetch their API keys from a vault at call time.<br>
+Minie: a pixel dog that lives on my GNOME desktop. Below.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+## Say hi
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=siddhant-k08&show_icons=true&locale=en&layout=compact" alt="siddhant-k08" /></p>
+[Portfolio](https://portfolio-siddhant-kulkarnis-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/siddhant-kulkarni-047a00226/) · [X](https://x.com/Siddhant8903)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=siddhant-k08&show_icons=true&locale=en" alt="siddhant-k08" /></p>
+<img src="assets/minie.gif" alt="Minie, a pixel Shih Tzu, walking back and forth" width="100%">
