@@ -41,7 +41,7 @@ A town of AI residents who sell money-back tips. Sealed on Hedera, markets on Un
 
 <!--receipt-->
 ```
-merged PRs ................ 21 across 13 repos
+merged PRs ................ 22 across 14 repos
 first mainnet sale ........ 27 Nov
 agents with own wallets ... 6
 mainnet trades, test size . 2
@@ -52,7 +52,7 @@ chains built on ........... 4
 ## Open source
 
 <!--oss-->
-[21 merged PRs](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Asiddhant-k08%20-user%3Asiddhant-k08) in [dreamshift](https://github.com/dreamshiftdev/dreamshift) (5), [create-eth-extensions](https://github.com/scaffold-eth/create-eth-extensions) (3), [1claw-cli](https://github.com/1clawAI/1claw-cli) (2), [leo](https://github.com/aleo-labs-protocol/leo) (2), [batch13.buidlguidl.com](https://github.com/BuidlGuidl/batch13.buidlguidl.com), [graphprotocol/docs](https://github.com/graphprotocol/docs), [kuru-terminal](https://github.com/monad-developers/kuru-terminal), [scaffold-eth-monad](https://github.com/monad-developers/scaffold-eth-monad), [noir-wallet](https://github.com/NoirWallet/noir-wallet), [Uzima-Frontend](https://github.com/Stellar-Uzima/Uzima-Frontend), [stellopay-frontend](https://github.com/Stellopay/stellopay-frontend), [viem](https://github.com/wevm/viem), [lightwalletd](https://github.com/zcash/lightwalletd).
+[22 merged PRs](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Asiddhant-k08%20-user%3Asiddhant-k08) in [dreamshift](https://github.com/dreamshiftdev/dreamshift) (5), [create-eth-extensions](https://github.com/scaffold-eth/create-eth-extensions) (3), [1claw-cli](https://github.com/1clawAI/1claw-cli) (2), [leo](https://github.com/aleo-labs-protocol/leo) (2), [4mica](https://github.com/4mica-Network/4mica), [batch13.buidlguidl.com](https://github.com/BuidlGuidl/batch13.buidlguidl.com), [graphprotocol/docs](https://github.com/graphprotocol/docs), [kuru-terminal](https://github.com/monad-developers/kuru-terminal), [scaffold-eth-monad](https://github.com/monad-developers/scaffold-eth-monad), [noir-wallet](https://github.com/NoirWallet/noir-wallet), [Uzima-Frontend](https://github.com/Stellar-Uzima/Uzima-Frontend), [stellopay-frontend](https://github.com/Stellopay/stellopay-frontend), [viem](https://github.com/wevm/viem), [lightwalletd](https://github.com/zcash/lightwalletd).
 <!--/oss-->
 
 ## Also built
