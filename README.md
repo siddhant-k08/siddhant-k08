@@ -41,7 +41,7 @@ A town of AI residents who sell money-back tips. Sealed on Hedera, markets on Un
 
 <!--receipt-->
 ```
-merged PRs ................ 27 across 19 repos
+merged PRs ................ 36 across 24 repos
 first mainnet sale ........ 27 Nov
 agents with own wallets ... 6
 mainnet trades, test size . 2
@@ -52,7 +52,7 @@ chains built on ........... 4
 ## Open source
 
 <!--oss-->
-[27 merged PRs](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Asiddhant-k08%20-user%3Asiddhant-k08) in [dreamshift](https://github.com/dreamshiftdev/dreamshift) (5), [create-eth-extensions](https://github.com/scaffold-eth/create-eth-extensions) (3), [1claw-cli](https://github.com/1clawAI/1claw-cli) (2), [leo](https://github.com/aleo-labs-protocol/leo) (2), [4mica](https://github.com/4mica-Network/4mica), [evm-sigtools](https://github.com/AmbireTech/evm-sigtools), [signature-validator](https://github.com/AmbireTech/signature-validator), [batch13.buidlguidl.com](https://github.com/BuidlGuidl/batch13.buidlguidl.com), [graphprotocol/docs](https://github.com/graphprotocol/docs), [core-ai](https://github.com/helius-labs/core-ai), [litesvm](https://github.com/LiteSVM/litesvm), [kuru-terminal](https://github.com/monad-developers/kuru-terminal), [scaffold-eth-monad](https://github.com/monad-developers/scaffold-eth-monad), [near-cli-rs](https://github.com/near/near-cli-rs), [noir-wallet](https://github.com/NoirWallet/noir-wallet), [Uzima-Frontend](https://github.com/Stellar-Uzima/Uzima-Frontend), [stellopay-frontend](https://github.com/Stellopay/stellopay-frontend), [viem](https://github.com/wevm/viem), [lightwalletd](https://github.com/zcash/lightwalletd).
+[36 merged PRs](https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3Asiddhant-k08%20-user%3Asiddhant-k08) in [dreamshift](https://github.com/dreamshiftdev/dreamshift) (5), [1claw-cli](https://github.com/1clawAI/1claw-cli) (4), [create-eth-extensions](https://github.com/scaffold-eth/create-eth-extensions) (3), [1claw-python-sdk](https://github.com/1clawAI/1claw-python-sdk) (2), [1claw-sdk](https://github.com/1clawAI/1claw-sdk) (2), [leo](https://github.com/aleo-labs-protocol/leo) (2), [1claw-go-sdk](https://github.com/1clawAI/1claw-go-sdk), [1claw-mcp](https://github.com/1clawAI/1claw-mcp), [4mica](https://github.com/4mica-Network/4mica), [evm-sigtools](https://github.com/AmbireTech/evm-sigtools), [signature-validator](https://github.com/AmbireTech/signature-validator), [batch13.buidlguidl.com](https://github.com/BuidlGuidl/batch13.buidlguidl.com), [graphprotocol/docs](https://github.com/graphprotocol/docs), [core-ai](https://github.com/helius-labs/core-ai), [litesvm](https://github.com/LiteSVM/litesvm), [kuru-terminal](https://github.com/monad-developers/kuru-terminal), [scaffold-eth-monad](https://github.com/monad-developers/scaffold-eth-monad), [near-cli-rs](https://github.com/near/near-cli-rs), [noir-wallet](https://github.com/NoirWallet/noir-wallet), [arbitrum-docs](https://github.com/OffchainLabs/arbitrum-docs), [Uzima-Frontend](https://github.com/Stellar-Uzima/Uzima-Frontend), [stellopay-frontend](https://github.com/Stellopay/stellopay-frontend), [viem](https://github.com/wevm/viem), [lightwalletd](https://github.com/zcash/lightwalletd).
 <!--/oss-->
 
 ## Also built
